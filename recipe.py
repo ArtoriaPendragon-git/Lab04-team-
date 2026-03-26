@@ -13,8 +13,11 @@ def my_favourite_recipe():
 }
     return recipe
  
-if StrawberryMilkshkae == ""
-
-
-
+if name == "main":
+food = junhuading_StrawberryMilkshake_recipe()
+  print("Recipe Name:",food["name"])
+ print("Ingreidents:",food["ingreidents"])
+ print("Cooking Steps:")
+ for i , step in enumerate(food["steps"],1):
+   print(f"{i}.{step}")
 
